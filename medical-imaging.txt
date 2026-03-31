@@ -1,2 +1,4 @@
 # Medical Imaging
 Overview of MRI, CT, and Ultrasound modalities.
+
+MRI uses strong magnetic fields and radio waves to generate images.
