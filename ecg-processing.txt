@@ -1,0 +1,2 @@
+# ECG Signal Processing
+Focuses on analyzing the electrical activity of the heart.
